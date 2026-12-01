@@ -368,3 +368,33 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
   publisher={Springer},
   abstract={We present a discontinuous Galerkin method based on interior penalization for the approximation of the eigenvalues and eigenfunctions of the non-symmetric Oseen eigenvalue problem. The problem is posed in both two and three dimensions, and the numerical method can be implemented using either a symmetric or a non-symmetric penalty approach. Due to the non-conformity of the finite element spaces, we employ the theory of non-compact operators to establish the convergence and spectral correctness of the proposed schemes. We present a complete computational analysis of the method, where the influence of the stabilization parameter on the emergence of spurious eigenvalues and error behavior is reported.}
 }
+
+@article{adak2027steklovvem,
+  title={Conforming and non-conforming virtual element methods for the biharmonic Steklov eigenvalue problem with minimum regularity},
+  author={Dibyendu Adak and Daniele Boffi and Francesca Gardini and Gianmarco Manzini and Jesus Vellojin},
+  journal={Computer Methods in Applied Mechanics and Engineering},
+  year={2027},
+  arxiv={2606.15340},
+  html={https://arxiv.org/abs/2606.15340},
+  abstract={In this work, we analyze the conforming and $C^0$-non-conforming Virtual Element Method for a fourth-order Steklov eigenvalue problem on a generally shaped, possibly nonconvex, polygonal domain. By employing an enriching operator, we derive the convergence analysis using the discrete $H^2$ seminorm, and the $H^1$ and $L^2$ norms. We use the Babu\v{s}ka--Osborn spectral theory to prove that the numerical scheme approximates the spectrum without introducing any spurious eigenvalue. Moreover, we derive the optimal order of convergence for eigenfunctions and double order for eigenvalues. We assess the performance of the method on several numerical tests using different families of polygonal meshes.}
+}
+
+@unpublished{campana2026quasinewtonian,
+  title={A Class of Monotone Quasi-Newtonian Flows Coupled to Nonlinear Equations: Analysis and Finite Element Approximation},
+  author={Gilberto Campaña and Víctor Vallejo and Jesus Vellojin},
+  year={2026},
+  arxiv={2611.28909},
+  html={https://arxiv.org/abs/2611.28909},
+  note={Preprint},
+  abstract={We analyze a monotone quasi-Newtonian flow coupled with nonlinear heat and concentration equations. In the model, the viscosity depends on the temperature, the concentration, and the velocity gradient, and the diffusivities depend on the temperature and the concentration. We show the existence of weak solutions without smallness assumptions on the data, and their uniqueness under suitable smallness and regularity assumptions. For the numerical approximation, we consider the Taylor--Hood and mini elements. We prove that the discrete solutions converge, up to a subsequence, to a weak solution, and we derive a quasi-best approximation result and convergence rates. We present numerical experiments in two and three dimensions that illustrate the theory.}
+}
+
+@unpublished{khan2026pseudostresselasticity,
+  title={A locking free mixed FEM based on a pure pseudostress based formulation for the elasticity eigenproblem},
+  author={Arbaz Khan and Felipe Lepe and Jesus Vellojin},
+  year={2026},
+  arxiv={2607.06890},
+  html={https://arxiv.org/abs/2607.06890},
+  note={Preprint},
+  abstract={We analyze a novel locking-free mixed formulation for the elasticity eigenvalue problem in both two and three dimensions, expressed exclusively in terms of the pseudostress tensor. An important feature of this formulation is that it does not require the enforcement of symmetry, either in a weak or strong sense. The displacement of the structure is recovered via a postprocess of the computed pseudostress. We introduce a mixed finite element method based in the tensorial version of the standard families of finite elements to discretize the space H(div). We prove convergence and a priori error estimates under the theory of non-compact operators. Additionally, we perform an a posteriori error analysis for the problem, proving reliability and efficiency of the proposed indicator. We validate our theoretical results with numerical tests on different geometrical and physical configurations.}
+}
