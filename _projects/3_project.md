@@ -2,7 +2,7 @@
 layout: page
 title: FEMLab USM
 description: Numerical analysis group at Universidad Técnica Federico Santa María
-img: assets/img/femlab_usm.png
+img: assets/img/femlab_usm_white.png
 importance: 1
 category: work
 related_publications: false
