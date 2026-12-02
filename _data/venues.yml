@@ -1,2 +1,58 @@
-# Journal/venue abbreviation badges (abbr -> url + color)
-{}
+# Journal badges shown next to each publication (key = `abbr` field in papers.bib).
+# Colors are grouped by publisher.
+
+# Elsevier
+"CMAME":
+  url: https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering
+  color: "#d9661f"
+"JCAM":
+  url: https://www.sciencedirect.com/journal/journal-of-computational-and-applied-mathematics
+  color: "#d9661f"
+"CAMWA":
+  url: https://www.sciencedirect.com/journal/computers-and-mathematics-with-applications
+  color: "#d9661f"
+"APNUM":
+  url: https://www.sciencedirect.com/journal/applied-numerical-mathematics
+  color: "#d9661f"
+"AMM":
+  url: https://www.sciencedirect.com/journal/applied-mathematical-modelling
+  color: "#d9661f"
+
+# SIAM
+"SISC":
+  url: https://epubs.siam.org/journal/sjoce3
+  color: "#0b3d6e"
+
+# Springer
+"JSC":
+  url: https://link.springer.com/journal/10915
+  color: "#2b6ca3"
+"Numer. Math.":
+  url: https://link.springer.com/journal/211
+  color: "#2b6ca3"
+"Calcolo":
+  url: https://link.springer.com/journal/10092
+  color: "#2b6ca3"
+
+# Oxford University Press
+"IMAJNA":
+  url: https://academic.oup.com/imajna
+  color: "#002147"
+
+# EDP Sciences
+"M2AN":
+  url: https://www.esaim-m2an.org
+  color: "#6b3a8c"
+
+# Wiley
+"IJNMF":
+  url: https://onlinelibrary.wiley.com/journal/10970363
+  color: "#2a7a63"
+"NMPDE":
+  url: https://onlinelibrary.wiley.com/journal/10982426
+  color: "#2a7a63"
+
+# Preprints
+"arXiv":
+  url: https://arxiv.org
+  color: "#b31b1b"

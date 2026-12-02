@@ -4,6 +4,7 @@
 #################################################################
 ######### JOURNAL ARTICLES ######################################
 @article{khan2023finiteelementanalysisnearly,
+  abbr={Numer. Math.},
       abstract={In this paper we present a mathematical and numerical analysis of an eigenvalue problem associated to the elasticity-Stokes equations stated in two and three dimensions. Both problems are related through the Herrmann pressure. Employing the Babu\v ska--Brezzi theory, it is proved that the resulting continuous and discrete variational formulations are well-posed. In particular, the finite element method is based on general inf-sup stables pairs for the Stokes system, such that, Taylor--Hood finite elements. By using a general approximation theory for compact operators, we obtain optimal order error estimates for the eigenfunctions and a double order for the eigenvalues. Under mild assumptions, we have that these estimates hold with constants independent of the Lamé coefficient λ. In addition, we carry out the reliability and efficiency analysis of a residual-based a posteriori error estimator for the spectral problem. We report a series of numerical tests in order to assess the performance of the method and its behavior when the nearly incompressible case of elasticity is considered.},
       title={Finite element analysis of the nearly incompressible linear elasticity eigenvalue problem with variable coefficients},
       author={Arbaz Khan and Felipe Lepe and David Mora and Jesus Vellojin},
@@ -18,6 +19,7 @@
 }
 
 @unpublished{khan2024divergenceconformingfiniteelement,
+  abbr={arXiv},
       abstract={We propose a model for the coupling of flow and transport equations with porous membrane-type conditions on part of the boundary. The governing equations consist of the incompressible Navier--Stokes equations coupled with an advection-diffusion equation, and we employ a Lagrange multiplier to enforce the coupling between penetration velocity and transport on the membrane, while mixed boundary conditions are considered in the remainder of the boundary. We show existence and uniqueness of the continuous problem using a fixed-point argument. Next, an H(div)-conforming finite element formulation is proposed, and we address its a priori error analysis. The method uses an upwind approach that provides stability in the convection-dominated regime. We showcase a set of numerical examples validating the theory and illustrating the use of the new methods in the simulation of reverse osmosis processes.},
       title={Divergence conforming finite element methods for flow-transport coupling with osmotic effects},
       author={Arbaz Khan and David Mora and Ricardo Ruíz-Baier and Jesus Vellojin},
@@ -29,6 +31,7 @@
 }
 
 @article{aldana2026reverseosmosisthreefield,
+  abbr={IMAJNA},
   title={Numerical analysis of a three-field formulation for a reverse osmosis model},
   author={Eider Aldana and Ricardo Oyarzúa and Jesus Vellojin},
   journal={IMA Journal of Numerical Analysis},
@@ -38,6 +41,7 @@
 }
 
 @article{lepe2024mixedfiniteelementmethod,
+  abbr={SISC},
       abstract={In this paper, we introduce and analyze a mixed formulation for the Oseen eigenvalue problem by introducing the pseudostress tensor as a new unknown, allowing us to eliminate the fluid pressure. The well-posedness of the solution operator is established using a fixed-point argument. For the numerical analysis, we use the tensorial versions of Raviart-Thomas and Brezzi-Douglas-Marini elements to approximate the pseudostress, and piecewise polynomials for the velocity. Convergence and a priori error estimates are derived based on compact operator theory. We present a series of numerical tests in two and three dimensions to confirm the theoretical findings.},
       title={A Mixed finite element method for the velocity-pseudostress formulation of the Oseen eigenvalue problem},
       author={Felipe Lepe and Gonzalo Rivera and Jesus Vellojin},
@@ -52,6 +56,7 @@
 }
 
 @article{khan2024interiorpenaltydiscontinuousgalerkin,
+  abbr={SISC},
       abstract={This paper studies the family of interior penalty discontinuous Galerkin methods for solving the Herrmann formulation of the linear elasticity eigenvalue problem in heterogeneous media. By employing a weighted Lamé coefficient norm within the framework of non-compact operators theory, we prove convergence of both continuous and discrete eigenvalue problems as the mesh size approaches zero, independently of the Lamé constants. Additionally, we conduct an a posteriori analysis and propose a reliable and efficient estimator. The theoretical findings are supported by numerical experiments.},
       title={Interior penalty discontinuous Galerkin methods for the nearly incompressible elasticity eigenvalue problem with heterogeneous media},
       author={Arbaz Khan and Felipe Lepe and Jesus Vellojin},
@@ -66,6 +71,7 @@
 }
 
 @article{mora2024nitschestabilizedvirtualelement,
+  abbr={M2AN},
 abstract={In this paper, we formulate, analyse and implement the discrete formulation of the Brinkman problem with mixed boundary conditions, including slip boundary condition, using the Nitsche's technique for virtual element methods. The divergence conforming virtual element spaces for the velocity function and piecewise polynomials for pressure are approached for the discrete scheme. We derive a robust stability analysis of the Nitsche stabilized discrete scheme for this model problem. We establish an optimal and vigorous a priori error estimates of the discrete scheme with constants independent of the viscosity. Moreover, a set of numerical tests demonstrates the robustness with respect to the physical parameters and verifies the derived convergence results.},
       title={Nitsche stabilized Virtual element approximations for a Brinkman problem with mixed boundary conditions},
       author={David Mora and Jesus Vellojin and Nitesh Verma},
@@ -82,6 +88,7 @@ abstract={In this paper, we formulate, analyse and implement the discrete formul
 ##############################################################################
 ###############################################################################
 @article{adak2025nonconforming,
+  abbr={CAMWA},
   abstract={This study presents an in-depth analysis of the nonconforming virtual element method (VEM) as a novel approach for approximating the eigenvalues of the Schrödinger equation. Central to the strategy is deploying the L2 projection operator to discretize potential terms within the model problem. Through compact operator theory, we rigorously establish the methodology's capability to achieve double-order convergence rates for the eigenvalue spectrum. Addressing the challenge posed by the nonconformity of the discrete space, we redefine the solution operator on a weaker space, which aligns with the Babuška-Osborn compactness framework. A comprehensive set of numerical experiments confirms the theoretical findings, showing the approximation qualities and computational efficiency of the method. A series of potential functions are used to illustrate the various challenges behind the choice of a potential for the simulation of the Schrödinger eigenvalue problem. These results confirm the potential of the nonconforming VEM as a robust and accurate tool for quantum mechanical eigenvalue problems.},
   title={Nonconforming virtual element method for the Schr{\"o}dinger eigenvalue problem},
   author={Adak, Dibyendu and Manzini, Gianmarco and Vellojin, Jesus},
@@ -95,6 +102,7 @@ abstract={In this paper, we formulate, analyse and implement the discrete formul
 }
 
 @article{lepe2024finite,
+  abbr={APNUM},
 abstract={The present paper introduces the analysis of the eigenvalue problem for the elasticity equations when the so-called Navier-Lam\'e system is considered. This system incorporates the displacement, rotation, and pressure of a linear elastic structure. The analysis of the spectral problem is based on the compact operator theory. A finite element method using polynomials of degree $k \geq 1$ is employed to approximate the eigenfrequencies and eigenfunctions of the system. Convergence and error estimates are presented. An a posteriori error analysis is also performed, where the reliability and efficiency of the proposed estimator are proven. We conclude this contribution by reporting a series of numerical tests to assess the performance of the proposed numerical method for both a priori and a posteriori estimates.},
 	title={Finite element analysis for the Navier-Lam{\'e} eigenvalue problem},
 	author={Lepe, Felipe and Rivera, Gonzalo and Vellojin, Jesus},
@@ -108,6 +116,7 @@ abstract={The present paper introduces the analysis of the eigenvalue problem fo
 }
 
 @article{HERNANDEZ2021305,
+  abbr={CAMWA},
 title = {A locking-free finite element formulation for a non-uniform linear viscoelastic Timoshenko beam},
 journal = {Computers & Mathematics with Applications},
 volume = {99},
@@ -122,6 +131,7 @@ abstract = {In this paper we use a modified constitutive law in a hereditary int
 }
 
 @article{HERNANDEZ2020180,
+  abbr={AMM},
 title = {Modelling of thin viscoelastic shell structures under Reissner–Mindlin kinematic assumption},
 journal = {Applied Mathematical Modelling},
 volume = {79},
@@ -136,6 +146,7 @@ abstract = {In this paper, we study thin viscoelastic shell structures using a c
 }
 
 @article{doi:10.1137/21M1402959,
+  abbr={SISC},
 author = {Lepe, Felipe and Rivera, Gonzalo and Vellojin, Jesus},
 title = {Mixed Methods for the Velocity-Pressure-Pseudostress Formulation of the Stokes Eigenvalue Problem},
 journal = {SIAM Journal on Scientific Computing},
@@ -159,6 +170,7 @@ eprint = {
 
 
 @article{LEPE2023114798,
+  abbr={JCAM},
 title = {Error estimates for a vorticity-based velocity–stress formulation of the Stokes eigenvalue problem},
 journal = {Journal of Computational and Applied Mathematics},
 volume = {420},
@@ -174,6 +186,7 @@ abstract = {The aim of this paper is to analyze a mixed formulation for the two 
 
 
 @article{LEPE2024115700,
+  abbr={JCAM},
 title = {Discontinuous Galerkin methods for the acoustic vibration problem},
 journal = {Journal of Computational and Applied Mathematics},
 volume = {441},
@@ -188,6 +201,7 @@ abstract = {In two and three dimension we analyze discontinuous Galerkin methods
 }
 
 @article{https://doi.org/10.1002/fld.5252,
+  abbr={IJNMF},
 author = {Carro, Nicolás and Mora, David and Vellojin, Jesus},
 title = {A finite element model for concentration polarization and osmotic effects in a membrane channel},
 journal = {International Journal for Numerical Methods in Fluids},
@@ -204,6 +218,7 @@ year = {2024}
 
 
 @article{lepe2022_afem,
+  abbr={JSC},
 	abstract = {In this paper we analyze a posteriori error estimates for a mixed formulation of the linear elasticity eigenvalue problem. A posteriori estimators for the nearly and perfectly compressible elasticity spectral problems are proposed. With a post-process argument, we are able to prove reliability and efficiency for the proposed estimators. The numerical method is based in Raviart-Thomas elements to approximate the pseudostress and piecewise polynomials for the displacement. We illustrate our results with numerical tests in two and three dimensions.},
 	author = {Lepe, Felipe and Rivera, Gonzalo and Vellojin, Jesus},
 	date = {2022/08/22},
@@ -223,6 +238,7 @@ year = {2024}
 
 
 @article{LEPE2024116959,
+  abbr={CMAME},
 title = {Finite element analysis of the Oseen eigenvalue problem},
 journal = {Computer Methods in Applied Mechanics and Engineering},
 volume = {425},
@@ -237,6 +253,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{refId0,
+  abbr={M2AN},
     abstract ={We present the analysis of an abstract parameter-dependent  mixed variational formulation based on
     Volterra integrals of second kind. Adapting the classic mixed theory in the Volterra equations setting, we prove
     the well posedness of the resulting system. Stability and error estimates are derived, where all the estimates are independent of the perturbation parameter. We  provide applications of the developed analysis  for a viscoelastic Timoshenko beam and report numerical tests for this problem. We also comment, numerically, the performance of a viscoelastic Reissner-Mindlin plate.},
@@ -253,6 +270,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 
 
 @article{lepe_calcolo_stokes,
+  abbr={Calcolo},
 	abstract = {In two and three dimensions, we design and analyze a posteriori error estimators for the mixed Stokes eigenvalue problem. The unknowns on this mixed formulation are the pseudotress, velocity and pressure. With a lowest order mixed finite element scheme, together with a postprocressing technique, we prove that the proposed estimator is reliable and efficient. We illustrate the results with several numerical tests in two and three dimensions in order to assess the performance of the estimator.},
 	author = {Lepe, Felipe and Vellojin, Jesus},
 	date = {2023/11/13},
@@ -273,6 +291,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 #################################################################
 ######### ADDED FROM CV / ORCID #################################
 @article{anaya2026nitschebrinkman,
+  abbr={CMAME},
   title={A Nitsche-based FEM with Grad-Div stabilization for the velocity-pressure formulation of the Brinkman problem with mixed boundary conditions on the pressure},
   author={V. Anaya and Y. Capuñay and R. Caraballo and Jesus Vellojin},
   journal={Computer Methods in Applied Mechanics and Engineering},
@@ -284,6 +303,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{lepe2026dgstokesbrinkman,
+  abbr={CMAME},
   title={Discontinuous Galerkin approximation for a Stokes-Brinkman-type formulation of the eigenvalue problem in porous media},
   author={Felipe Lepe and Gonzalo Rivera and Jesus Vellojin},
   journal={Computer Methods in Applied Mechanics and Engineering},
@@ -296,6 +316,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{lepe2026pseudostressstokesbrinkman,
+  abbr={NMPDE},
   title={Pseudostress-Based Velocity Formulation for the Stokes-Brinkman-Type Eigenvalue Problem: A Priori and a Posteriori Error Analysis},
   author={Felipe Lepe and Gonzalo Rivera and Jesus Vellojin},
   journal={Numerical Methods for Partial Differential Equations},
@@ -308,6 +329,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{mora2026biotbrinkman,
+  abbr={CMAME},
   title={A virtual element method for the Biot-Brinkman equations using Nitsche's technique},
   author={David Mora and Jesus Vellojin and Nitesh Verma},
   journal={Computer Methods in Applied Mechanics and Engineering},
@@ -320,6 +342,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{lepe2025stokesbrinkmanporous,
+  abbr={JSC},
   title={A Stokes-Brinkman-type formulation for the eigenvalue problem in porous media},
   author={Felipe Lepe and Gonzalo Rivera and Jesus Vellojin},
   journal={Journal of Scientific Computing},
@@ -332,6 +355,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{lepe2027vorticitystokesbrinkman,
+  abbr={JCAM},
   title={A vorticity-based velocity-stress formulation for the Stokes-Brinkman eigenvalue problem},
   author={Felipe Lepe and Gonzalo Rivera and Jesus Vellojin},
   journal={Journal of Computational and Applied Mathematics},
@@ -345,6 +369,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{khan2026herrmannelastoacoustic,
+  abbr={IMAJNA},
   title={Finite element analysis for a Herrmann pressure formulation of the elastoacoustic eigenvalue problem with variable coefficients},
   author={Arbaz Khan and Felipe Lepe and David Mora and Ricardo Ruíz-Baier and Jesus Vellojin},
   journal={IMA Journal of Numerical Analysis},
@@ -356,6 +381,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{lepe2026ipdgoseen,
+  abbr={JSC},
   title={IPDG Discretizations for the Oseen Eigenvalue Problem},
   author={Felipe Lepe and Gonzalo Rivera and Jesus Vellojin},
   journal={Journal of Scientific Computing},
@@ -370,6 +396,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @article{adak2027steklovvem,
+  abbr={CMAME},
   title={Conforming and non-conforming virtual element methods for the biharmonic Steklov eigenvalue problem with minimum regularity},
   author={Dibyendu Adak and Daniele Boffi and Francesca Gardini and Gianmarco Manzini and Jesus Vellojin},
   journal={Computer Methods in Applied Mechanics and Engineering},
@@ -382,6 +409,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @unpublished{campana2026quasinewtonian,
+  abbr={arXiv},
   title={A Class of Monotone Quasi-Newtonian Flows Coupled to Nonlinear Equations: Analysis and Finite Element Approximation},
   author={Gilberto Campaña and Víctor Vallejo and Jesus Vellojin},
   year={2026},
@@ -392,6 +420,7 @@ abstract = {We propose and analyze a finite element method for the Oseen eigenva
 }
 
 @unpublished{khan2026pseudostresselasticity,
+  abbr={arXiv},
   title={A locking free mixed FEM based on a pure pseudostress based formulation for the elasticity eigenproblem},
   author={Arbaz Khan and Felipe Lepe and Jesus Vellojin},
   year={2026},
