@@ -21,7 +21,7 @@
 # SIAM
 "SISC":
   url: https://epubs.siam.org/journal/sjoce3
-  color: "#0b3d6e"
+  color: "#127a8a"
 
 # Springer
 "JSC":
@@ -37,12 +37,12 @@
 # Oxford University Press
 "IMAJNA":
   url: https://academic.oup.com/imajna
-  color: "#002147"
+  color: "#4a5bb5"
 
 # EDP Sciences
 "M2AN":
   url: https://www.esaim-m2an.org
-  color: "#6b3a8c"
+  color: "#7a4ea3"
 
 # Wiley
 "IJNMF":
