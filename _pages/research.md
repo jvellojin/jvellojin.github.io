@@ -5,16 +5,16 @@ title: Research
 description: Numerical analysis of partial differential equations, with a focus on eigenvalue problems and their applications in fluid and solid mechanics.
 nav: true
 nav_order: 1
-related_publications: true
+related_publications: false
 ---
 
-My research is distinguished by a strong computational focus, emphasizing efficiency and robustness as fundamental pillars. I design, analyze and implement finite element, virtual element and discontinuous Galerkin methods, proving a priori and a posteriori error estimates and validating them with numerical experiments in two and three dimensions. Below are my main research lines; the publications associated with each line are listed at the end of the page.
+My research is distinguished by a strong computational focus, emphasizing efficiency and robustness as fundamental pillars. I design, analyze and implement finite element, virtual element and discontinuous Galerkin methods, proving a priori and a posteriori error estimates and validating them with numerical experiments in two and three dimensions. Below are my main research lines. My complete list of publications is available on the [Publications]({{ "/publications/" | relative_url }}) page.
 
 ---
 
 ## Eigenvalue problems in fluid mechanics
 
-I study the spectral approximation of the Stokes, Oseen and Stokes–Brinkman eigenvalue problems, the latter modelling flows in porous media. A recurring theme is the use of **mixed formulations**, in which the stress, pseudostress or vorticity are introduced as additional unknowns of physical interest while the pressure is recovered by a post-process. The Oseen problem is non-symmetric and leads to complex eigenvalues, which calls for the spectral theory of non-compact and non-selfadjoint operators. I analyze conforming mixed methods and discontinuous Galerkin schemes, the influence of stabilization parameters on the appearance of spurious eigenvalues, and reliable and efficient a posteriori estimators that drive adaptive refinement {% cite lepe2022stokesvpp LEPE2023114798 lepe_calcolo_stokes LEPE2024116959 lepe2024mixedfiniteelementmethod lepe2025stokesbrinkmanporous lepe2026dgstokesbrinkman lepe2026pseudostressstokesbrinkman lepe2026ipdgoseen lepe2027vorticitystokesbrinkman %}.
+I study the spectral approximation of the Stokes, Oseen and Stokes–Brinkman eigenvalue problems, the latter modelling flows in porous media. A recurring theme is the use of **mixed formulations**, in which the stress, pseudostress or vorticity are introduced as additional unknowns of physical interest while the pressure is recovered by a post-process. The Oseen problem is non-symmetric and leads to complex eigenvalues, which calls for the spectral theory of non-compact and non-selfadjoint operators. I analyze conforming mixed methods and discontinuous Galerkin schemes, the influence of stabilization parameters on the appearance of spurious eigenvalues, and reliable and efficient a posteriori estimators that drive adaptive refinement.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-10 mt-3 mt-md-0">
@@ -29,7 +29,7 @@ I study the spectral approximation of the Stokes, Oseen and Stokes–Brinkman ei
 
 ## Spectral problems in solid mechanics and vibrations
 
-I work on eigenvalue problems for linear elasticity and related vibration problems, with special attention to the **nearly incompressible** regime, where standard discretizations suffer from locking. This includes elasticity with variable coefficients and heterogeneous media, the Navier–Lamé system, Herrmann pressure formulations of the elastoacoustic problem, pseudostress-based formulations that avoid imposing symmetry, and the acoustic vibration problem. The goal is to obtain convergence and error estimates that are robust with respect to the Lamé coefficients {% cite lepe2022_afem LEPE2024115700 lepe2024finite khan2023finiteelementanalysisnearly khan2024interiorpenaltydiscontinuousgalerkin khan2026herrmannelastoacoustic khan2026pseudostresselasticity %}.
+I work on eigenvalue problems for linear elasticity and related vibration problems, with special attention to the **nearly incompressible** regime, where standard discretizations suffer from locking. This includes elasticity with variable coefficients and heterogeneous media, the Navier–Lamé system, Herrmann pressure formulations of the elastoacoustic problem, pseudostress-based formulations that avoid imposing symmetry, and the acoustic vibration problem. The goal is to obtain convergence and error estimates that are robust with respect to the Lamé coefficients.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-7 mt-3 mt-md-0">
@@ -44,7 +44,7 @@ I work on eigenvalue problems for linear elasticity and related vibration proble
 
 ## Virtual element methods and Nitsche's technique
 
-The **virtual element method** extends finite elements to general polygonal and polyhedral meshes, which is useful for complex geometries and adaptive refinement. I develop conforming and non-conforming virtual element methods for eigenvalue problems, such as the Schrödinger equation and the fourth-order Steklov problem on non-convex domains with minimum regularity. I also use **Nitsche's technique** to impose non-standard boundary conditions weakly—slip and mixed conditions, or conditions on the pressure—in Brinkman and Biot–Brinkman models, both with virtual and finite elements {% cite adak2025nonconforming adak2027steklovvem mora2024nitschestabilizedvirtualelement mora2026biotbrinkman anaya2026nitschebrinkman %}.
+The **virtual element method** extends finite elements to general polygonal and polyhedral meshes, which is useful for complex geometries and adaptive refinement. I develop conforming and non-conforming virtual element methods for eigenvalue problems, such as the Schrödinger equation and the fourth-order Steklov problem on non-convex domains with minimum regularity. I also use **Nitsche's technique** to impose non-standard boundary conditions weakly—slip and mixed conditions, or conditions on the pressure—in Brinkman and Biot–Brinkman models, both with virtual and finite elements.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-10 mt-3 mt-md-0">
@@ -59,7 +59,7 @@ The **virtual element method** extends finite elements to general polygonal and 
 
 ## Flow–transport coupling and water desalination
 
-Motivated by **reverse osmosis** desalination, I study models that couple the Navier–Stokes equations with the transport of salt concentration, including membrane conditions that capture permeability, rejection and concentration polarization. I analyze well-posedness of these nonlinear coupled problems, design conforming, H(div)-conforming and three-field finite element methods, and simulate cross-flow channels with feed spacers. Related work addresses quasi-Newtonian flows coupled with nonlinear heat and concentration equations {% cite carro2024membranechannel aldana2026reverseosmosisthreefield khan2024divergenceconformingfiniteelement campana2026quasinewtonian %}.
+Motivated by **reverse osmosis** desalination, I study models that couple the Navier–Stokes equations with the transport of salt concentration, including membrane conditions that capture permeability, rejection and concentration polarization. I analyze well-posedness of these nonlinear coupled problems, design conforming, H(div)-conforming and three-field finite element methods, and simulate cross-flow channels with feed spacers. Related work addresses quasi-Newtonian flows coupled with nonlinear heat and concentration equations.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-10 mt-3 mt-md-0">
@@ -74,7 +74,7 @@ Motivated by **reverse osmosis** desalination, I study models that couple the Na
 
 ## Thin and viscoelastic structures
 
-Slender structures such as beams, plates and shells are prone to **numerical locking** as their thickness tends to zero. During my PhD I studied linear viscoelastic Timoshenko beams and Reissner–Mindlin shells whose constitutive law is written in hereditary integral form, leading to Volterra equations. I developed locking-free mixed finite element formulations with error estimates independent of the thickness {% cite HERNANDEZ2020180 HERNANDEZ2021305 refId0 %}.
+Slender structures such as beams, plates and shells are prone to **numerical locking** as their thickness tends to zero. During my PhD I studied linear viscoelastic Timoshenko beams and Reissner–Mindlin shells whose constitutive law is written in hereditary integral form, leading to Volterra equations. I developed locking-free mixed finite element formulations with error estimates independent of the thickness.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-12 mt-3 mt-md-0">
@@ -84,6 +84,10 @@ Slender structures such as beams, plates and shells are prone to **numerical loc
 <div class="caption">
     Deflection of a viscoelastic Reissner–Mindlin plate at different times. From Hernández, Lepe &amp; Vellojin, <em>ESAIM: M2AN</em> (2024).
 </div>
+
+---
+
+<p class="text-center"><a href="{{ '/publications/' | relative_url }}">See all publications &rarr;</a></p>
 
 ---
 
