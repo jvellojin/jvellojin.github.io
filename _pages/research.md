@@ -104,7 +104,6 @@ My research is carried out in collaboration with colleagues from Chile and abroa
 | Felipe Lepe | Universidad del Bío-Bío |
 | David Mora | Universidad del Bío-Bío & CI²MA, Universidad de Concepción |
 | César Naranjo | Universidad Técnica Federico Santa María |
-| Enrique Otárola | Universidad Técnica Federico Santa María |
 | Ricardo Oyarzúa | Universidad del Bío-Bío & CI²MA, Universidad de Concepción |
 | Gonzalo Rivera | Universidad de Los Lagos |
 | Pablo Venegas | Universidad del Bío-Bío |
@@ -123,4 +122,5 @@ My research is carried out in collaboration with colleagues from Chile and abroa
 | Franco Dassi | Università di Milano-Bicocca | Italy |
 | Ricardo Ruiz-Baier | Monash University | Australia |
 | Nicolás Carro | Technical University of Denmark | Denmark |
+| Edgar Mauricio Munar | Universidad Militar Nueva Granada | Colombia |
 | Iván Velásquez | Universidad Militar Nueva Granada | Colombia |
