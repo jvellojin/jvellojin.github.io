@@ -125,6 +125,5 @@ My research is carried out in collaboration with colleagues from Chile and abroa
 | Rubén Caraballo | Università di Milano-Bicocca | Italy |
 | Franco Dassi | Università di Milano-Bicocca | Italy |
 | Ricardo Ruiz-Baier | Monash University | Australia |
-| Nicolás Carro | Technical University of Denmark | Denmark |
 | Edgar Mauricio Munar | Universidad Militar Nueva Granada | Colombia |
 | Iván Velásquez | Universidad Militar Nueva Granada | Colombia |
