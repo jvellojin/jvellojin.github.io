@@ -44,7 +44,7 @@ I work on eigenvalue problems for linear elasticity and related vibration proble
 
 ## Virtual element methods and Nitsche's technique
 
-The **virtual element method** extends finite elements to general polygonal and polyhedral meshes, which is useful for complex geometries and adaptive refinement. I develop conforming and non-conforming virtual element methods for eigenvalue problems, such as the Schrödinger equation and the fourth-order Steklov problem on non-convex domains with minimum regularity. I also use **Nitsche's technique** to impose non-standard boundary conditions weakly—slip and mixed conditions, or conditions on the pressure—in Brinkman and Biot–Brinkman models, both with virtual and finite elements.
+The **virtual element method** extends finite elements to general polygonal and polyhedral meshes, which is useful for complex geometries and adaptive refinement. I develop conforming and non-conforming virtual element methods for eigenvalue problems, such as the Schrödinger equation and the fourth-order Steklov problem on non-convex domains with minimum regularity. I also use **Nitsche's technique** to impose non-standard boundary conditions weakly—slip and mixed conditions, or conditions on the pressure—in Brinkman and Biot–Brinkman models, both with virtual and finite elements, and I study how the weak imposition of boundary conditions affects the spectral approximation and a posteriori error estimation of elliptic eigenvalue problems.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-10 mt-3 mt-md-0">
