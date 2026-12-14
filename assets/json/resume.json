@@ -89,11 +89,18 @@
   ],
   "projects": [
     {
-      "name": "Nuevos desarrollos en la aplicación del método de elementos virtuales a flujos en medios porosos",
+      "name": "Modelado y aproximación espectral de problemas convección-difusión en mallas poligonales complejas — INV-CIAS-4323",
+      "entity": "Universidad Militar Nueva Granada, Bogotá, Colombia",
+      "startDate": "2026",
+      "endDate": "2027",
+      "summary": "Universidad Militar Nueva Granada, Bogotá, Colombia (2026–2027)."
+    },
+    {
+      "name": "Nuevos desarrollos en la aplicación del método de elementos virtuales a flujos en medios porosos — INV-CIAS-4115",
       "entity": "Universidad Militar Nueva Granada, Bogotá, Colombia",
       "startDate": "2025",
-      "endDate": "",
-      "summary": "Research assistant and scientific programmer. Universidad Militar Nueva Granada, Bogotá, Colombia (2025–present)."
+      "endDate": "2026",
+      "summary": "Research assistant and scientific programmer. Universidad Militar Nueva Granada, Bogotá, Colombia (2025–2026)."
     },
     {
       "name": "Research Stay — Università Milano-Bicocca",
