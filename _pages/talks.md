@@ -7,6 +7,8 @@ nav: true
 nav_order: 7
 ---
 
+**2026** — *Nitsche's method for the weak imposition of boundary conditions.* ICMAA 2026, Platinum Jubilee Conference of IIT Kharagpur, Indian Institute of Technology Kharagpur, Kharagpur, India.
+
 **2026** — *Nitsche-based finite element analysis for the Laplace eigenvalue problem.* XII Coloquio de Matemáticas Aplicadas, Universidad Militar Nueva Granada, Campus Nueva Granada, Cajicá, Colombia.
 
 **2026** — *A Virtual Element Method for the Biot-Brinkman Equations using Nitsche's Technique.* 2nd Latin American Congress on Industrial and Applied Mathematics (LACIAM 2026), Universidad Técnica Federico Santa María, Valparaíso, Chile.
