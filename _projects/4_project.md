@@ -29,7 +29,7 @@ The figure below illustrates the phenomenon of interest. When the blocks offer a
     </div>
 </div>
 <div class="caption">
-    Flow from left to right through the medium above, for two values of the resistance of the blocks relative to the matrix. Illustrative simulation of the Stokes–Brinkman equations prepared for this page; it is not a result of the manuscript mentioned below.
+    Flow from left to right through the medium above, for two values of the resistance of the blocks relative to the matrix. Lighter colors indicate faster flow. Illustrative simulation of the Stokes–Brinkman equations prepared for this page; it is not a result of the manuscript mentioned below.
 </div>
 
 ## Associated work
