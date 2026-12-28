@@ -16,14 +16,14 @@ The goal of the project is to study, analyze and validate a mixed virtual elemen
 - Its implementation on complex polygonal meshes, assessing its accuracy and order of convergence.
 - The design of residual-based a posteriori error estimators that drive adaptive mesh refinement.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-4 mt-3 mt-md-0">
+<div style="display: flex; gap: 0.75rem; align-items: flex-start;">
+    <div style="flex: 1 1 0; min-width: 0;">
         {% include figure.liquid loading="eager" path="assets/img/projects/umng_spectral_velocity.jpg" title="Velocity magnitude and streamlines" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
+    <div style="flex: 1 1 0; min-width: 0;">
         {% include figure.liquid loading="eager" path="assets/img/projects/umng_spectral_pressure.jpg" title="Pressure" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
+    <div style="flex: 1 1 0; min-width: 0;">
         {% include figure.liquid loading="eager" path="assets/img/projects/umng_spectral_eigenfunction.jpg" title="Computed eigenfunction" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
