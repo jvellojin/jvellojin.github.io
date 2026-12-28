@@ -13,7 +13,7 @@ related_publications: false
 The goal of the project is to develop virtual element methods for flow problems in porous media. Virtual elements work on general polygonal meshes, which makes them well suited to the complex geometries and internal interfaces found in these applications. The project covers the design of the numerical schemes, the analysis of their consistency and stability, their computational implementation, a posteriori error estimation, and the simulation of application problems on different families of meshes.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-9 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/projects/porous_medium_mesh.png" title="Porous medium and polygonal mesh" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
